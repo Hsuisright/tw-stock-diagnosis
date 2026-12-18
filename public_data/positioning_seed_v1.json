@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T15:48:09.751249+00:00",
+  "generated_at": "2026-12-18T15:45:32.024484+00:00",
   "source": "FinMind:TaiwanStockMarginPurchaseShortSale",
   "dataset": "TaiwanStockMarginPurchaseShortSale",
   "start_date": "2024-01-01",
-  "version": "672ba12d3890c3a2603a7204922de8806869ff56d031681c761fe02f08e7ade3",
+  "version": "81138ca52b3379156f49b8385689b26957e199a149dc7a94e06aa678fd24ab62",
   "tickers": {
     "2330": [
       {
@@ -8610,6 +8610,18 @@
         "short_sell": 1.0,
         "short_buy": 0.0,
         "short_cash_repayment": 6.0
+      },
+      {
+        "ticker": "2330",
+        "date": "2026-12-18",
+        "margin_balance": 27964.0,
+        "short_balance": 18.0,
+        "margin_buy": 704.0,
+        "margin_sell": 1326.0,
+        "margin_cash_repayment": 10.0,
+        "short_sell": 13.0,
+        "short_buy": 0.0,
+        "short_cash_repayment": 0.0
       }
     ],
     "2454": [
@@ -17215,6 +17227,18 @@
         "margin_cash_repayment": 1.0,
         "short_sell": 2.0,
         "short_buy": 3.0,
+        "short_cash_repayment": 0.0
+      },
+      {
+        "ticker": "2454",
+        "date": "2026-12-18",
+        "margin_balance": 10873.0,
+        "short_balance": 27.0,
+        "margin_buy": 245.0,
+        "margin_sell": 472.0,
+        "margin_cash_repayment": 10.0,
+        "short_sell": 4.0,
+        "short_buy": 0.0,
         "short_cash_repayment": 0.0
       }
     ],
@@ -25822,6 +25846,18 @@
         "short_sell": 3.0,
         "short_buy": 5.0,
         "short_cash_repayment": 0.0
+      },
+      {
+        "ticker": "2345",
+        "date": "2026-12-18",
+        "margin_balance": 1964.0,
+        "short_balance": 74.0,
+        "margin_buy": 255.0,
+        "margin_sell": 253.0,
+        "margin_cash_repayment": 0.0,
+        "short_sell": 7.0,
+        "short_buy": 1.0,
+        "short_cash_repayment": 0.0
       }
     ],
     "2412": [
@@ -34426,6 +34462,18 @@
         "margin_sell": 360.0,
         "margin_cash_repayment": 0.0,
         "short_sell": 0.0,
+        "short_buy": 9.0,
+        "short_cash_repayment": 0.0
+      },
+      {
+        "ticker": "2412",
+        "date": "2026-12-18",
+        "margin_balance": 867.0,
+        "short_balance": 301.0,
+        "margin_buy": 25.0,
+        "margin_sell": 30.0,
+        "margin_cash_repayment": 0.0,
+        "short_sell": 2.0,
         "short_buy": 9.0,
         "short_cash_repayment": 0.0
       }
